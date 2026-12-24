@@ -2,6 +2,10 @@
 
 A one-page resume with a 3D shader playground hidden inside the PDF.
 
+https://github.com/user-attachments/assets/2ff93ee7-af90-4170-8ba3-5d0e6c2d99a8
+
+The same file twice: on the left in macOS Quick Look, on the right in Chrome.
+
 Open [`shader.pdf`](shader.pdf) in Chrome and move your pointer over the picture. Press **Open playground** and the ink floods the page. Pick a shape, then edit the shader text and watch it change as you type.
 
 There is no WebGL, no canvas and no web page. It is one PDF file made of text and form fields.

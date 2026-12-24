@@ -47,6 +47,12 @@ test('hidden fields carry no artwork, because macOS would draw it', () => {
 	expect(pdf).not.toContain('/AP');
 });
 
+test('every field starts as both Hidden and NoView, because Preview ignores Hidden alone', () => {
+	const flags = [...pdf.matchAll(/\/Subtype \/Widget .*?\/F (\d+)/g)].map((match) => Number(match[1]));
+	expect(flags.length).toBeGreaterThan(1000);
+	expect(flags.every((flag) => flag === 34)).toBe(true);
+});
+
 test('stays a plain resume outside Chrome', () => {
 	const doc = open('PDF.js');
 	expect(doc.timers).toHaveLength(0);

@@ -25,7 +25,7 @@ The first frame is also printed into the page as normal PDF drawing. If the scri
 | Viewer | What you get |
 | --- | --- |
 | Chrome on macOS and Windows | The playground |
-| macOS Quick Look | The plain resume |
+| macOS Preview and Quick Look | The plain resume |
 | Firefox and other viewers | Meant to show the plain resume, not tested yet |
 
 Other browsers built on Chromium may work if they use its PDF viewer.

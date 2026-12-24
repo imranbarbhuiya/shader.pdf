@@ -30,7 +30,8 @@ const MARGIN = 40;
 const HEADER_BOTTOM = PAGE_HEIGHT - HERO.rows * CELL;
 const BODY = 10.5;
 const LEADING = 15;
-const HIDDEN = 2;
+// Hidden and NoView. Preview on macOS ignores Hidden alone, and showing a field in Chrome clears both.
+const HIDDEN = 2 | 32;
 const READ_ONLY = 1;
 const PUSH_BUTTON = 65536;
 
@@ -110,15 +111,16 @@ function drawResume(resume: Resume) {
 	return out.join('\n');
 }
 
-/** Lines of dots as drawing commands. A line of no length with round ends is a circle. */
+/** Lines of dots as drawing commands. A very short line with round ends is a circle. Preview drops lines of no length. */
 function drawDots(lines: string[], rgb: Rgb) {
 	const bySize = new Map<number, string[]>();
 	lines.forEach((line, r) => {
 		[...line].forEach((char, c) => {
 			if (char === ' ') return;
 			const level = char.charCodeAt(0) - FIRST_CODE + 1;
-			const at = `${n((c + 0.5) * CELL)} ${n(PAGE_HEIGHT - (r + 0.5) * CELL)}`;
-			bySize.set(level, [...(bySize.get(level) ?? []), `${at} m ${at} l`]);
+			const x = (c + 0.5) * CELL;
+			const y = n(PAGE_HEIGHT - (r + 0.5) * CELL);
+			bySize.set(level, [...(bySize.get(level) ?? []), `${n(x)} ${y} m ${n(x + 0.01)} ${y} l`]);
 		});
 	});
 	const paths = [...bySize].flatMap(([level, dots]) => [`${n(dotRadius(level) * 2 * CELL)} w`, ...dots, 'S']);

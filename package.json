@@ -1,0 +1,22 @@
+{
+	"name": "shader.pdf",
+	"version": "1.0.0",
+	"private": true,
+	"description": "A resume PDF with a live, editable 3D shader playground inside it. No WebGL, no canvas, only form fields.",
+	"license": "MIT",
+	"author": "Parbez <imranbarbhuiya.fsd@gmail.com>",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/imranbarbhuiya/shader.pdf.git"
+	},
+	"type": "module",
+	"scripts": {
+		"build": "bun build.ts",
+		"test": "bun test",
+		"typecheck": "tsc"
+	},
+	"devDependencies": {
+		"@types/bun": "^1.4.0",
+		"typescript": "^6.0.3"
+	}
+}

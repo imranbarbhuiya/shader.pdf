@@ -1,0 +1,84 @@
+{
+	"name": [
+		"Imran Hussain",
+		"Barbhuiya"
+	],
+	"role": "I build everything.",
+	"summary": "Languages, neural networks, Mac apps, oceans. If I get curious about how a thing works, I end up building one.",
+	"contact": [
+		"parbez.me",
+		"github.com/imranbarbhuiya",
+		"x.com/notparbez"
+	],
+	"work": [
+		{
+			"title": "I build worlds",
+			"subtitle": "Endless Ocean and Wet Lab",
+			"aside": "WebGL",
+			"points": [
+				"A sea you can swim in, in your browser. Reefs, islands and wrecks are worked out as you reach them, so it has no edge.",
+				"A chemistry lab where nothing is scripted. Colours, heat, gas and crystals come from measured data."
+			]
+		},
+		{
+			"title": "I build languages",
+			"subtitle": "Ran and TagScript",
+			"aside": "Go, TypeScript",
+			"points": [
+				"Ran is a programming language I made mostly for fun, after reading books about interpreters and compilers.",
+				"TagScript runs templates written by strangers. They can only do what you allow."
+			]
+		},
+		{
+			"title": "I build tiny brains",
+			"subtitle": "Neural Tiny-Models",
+			"aside": "TypeScript",
+			"points": [
+				"Three neural networks of about 3,000 parameters each. They spot ads, understand forms and read logs, all on your own computer."
+			]
+		},
+		{
+			"title": "I build tools",
+			"subtitle": "TouchGate, Tools UI and Game Arena",
+			"aside": "Swift, TypeScript",
+			"points": [
+				"Touch ID for any Mac app, and a menu bar home for local servers, worktrees and containers.",
+				"Snake and Tetris inside VS Code, for while the build runs."
+			]
+		}
+	],
+	"sidebar": [
+		{
+			"heading": "I build for",
+			"lines": [
+				"Web, mobile, desktop",
+				"Servers and terminals",
+				"The joy of figuring it out"
+			]
+		},
+		{
+			"heading": "I build with",
+			"lines": [
+				"TypeScript, Rust, Swift",
+				"Go, Python, WASM",
+				"Whatever the idea needs"
+			]
+		},
+		{
+			"heading": "I help build",
+			"lines": [
+				"discord.js",
+				"Sapphire",
+				"Vercel AI SDK",
+				"Effect",
+				"agent-device"
+			]
+		},
+		{
+			"heading": "I also built",
+			"lines": [
+				"This PDF. Open it in Chrome and press the yellow button."
+			]
+		}
+	]
+}
